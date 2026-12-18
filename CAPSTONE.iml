@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/test" isTestSource="true" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="module-library" exported="">
+      <library>
+        <CLASSES>
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-26.10.0.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module-library" scope="TEST">
+      <library name="JUnit4">
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/junit-4.13.1.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/hamcrest-core-1.3.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library" scope="TEST">
+      <library name="JUnit5">
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/junit-jupiter-5.14.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/junit-jupiter-api-5.14.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/opentest4j-1.3.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/junit-platform-commons-1.14.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/apiguardian-api-1.1.2.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/junit-jupiter-params-5.14.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/junit-jupiter-engine-5.14.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/junit-platform-engine-1.14.0.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="testng">
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/testng-7.1.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/jcommander-1.72.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/guice-4.1.0-no_aop.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/javax.inject-1.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/aopalliance-1.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/guava-19.0.jar!/" />
+          <root url="jar://$MODULE_DIR$/../CAPSTONE/lib/snakeyaml-1.21.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="library" name="mockito.junit.jupiter" level="project" />
+  </component>
+</module>
